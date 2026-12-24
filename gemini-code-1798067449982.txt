@@ -1,0 +1,27 @@
+quintal-ilustrado/
+├── index.html          ← (copie ou baixe o código aqui do editor ao lado)
+└── images/             ← (atenção: em inglês, sem "n"!)
+    ├── logo.png
+    ├── poster-coracao-feliz-1.jpg
+    ├── poster-coracao-feliz-sem-moldura.jpg
+    ├── poster-seja-sambista-1.jpg
+    ├── azulejo-o-que-e-o-amor.jpg
+    ├── azulejo-enquanto-eu-puder-sonhar.jpg
+    ├── azulejos-dupla-detalhe.jpg
+    ├── camiseta-dona-ivone-1.jpg (2 e 3)
+    ├── camiseta-pra-quem-sofreu-1.jpg (2 e 3)
+    ├── camiseta-originais-do-samba-1.jpg (2 e 3)
+    ├── camiseta-fundo-de-quintal-1.jpg (2 e 3)
+    ├── camiseta-sensacao-oya-1.jpg (2 e 3)
+    ├── camiseta-ser-sambista-1.jpg (2 e 3)
+    ├── ecobag-ser-sambista-1.jpg (2 e 3)
+    ├── ecobag-originais-do-samba-1.jpg (2 e 3)
+    ├── ecobag-fundo-de-quintal-1.jpg (2 e 3)
+    ├── porta-copos-cortica-1.jpg (e 2)
+    ├── porta-copos-ceramica-1.jpg (e 2)
+    ├── porta-copos-madeira-1.jpg (e 2)
+    ├── copo-casa-de-bamba-1.jpg (e 2)
+    ├── adesivos-quintal.jpg (e adesivos-quintal-2.jpg)
+    ├── kit-roda-de-samba.jpg
+    ├── kit-quintal-completo.jpg
+    └── kit-presente-premium.jpg
